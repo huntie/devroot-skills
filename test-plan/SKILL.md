@@ -10,6 +10,8 @@ A test plan shows what was run and what it proved, concrete over prose. In a com
 
 ## Decide what to run
 
+A test plan is the default for a full commit message. A user who has said they want none gets none: write no block, ask nothing, and leave verification to what the task itself needs.
+
 Ask only when the answer is not already there. It is already there when the task's plan under `vault/plans/` names the verification, the user asked for specific checks, the session has already run what the change needs, or the change is docs or copy with nothing to run. Otherwise ask once, before verifying, with two to four options fitted to the diff, each a one-line plan the user can pick, multi-select where they combine. Use AskUserQuestion where the harness has it, else a numbered list in chat. No answer, as in a non-interactive session, means the fallback.
 
 Options to draw from, by what the diff touches:

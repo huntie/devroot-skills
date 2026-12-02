@@ -51,7 +51,7 @@ For a visual change or a clear DevTools comparison, include one before/after scr
 
 ## Test plan
 
-Optional, as a `**Test plan**` block after the summary when something was run: what was run and what it proved, per the test-plan skill.
+A full message ends with a `**Test plan**` block by default, written by the test-plan skill: what was run and what it proved. The message has none when the user does not want test plans or that skill is not installed, and nothing stands in for it.
 
 ## React Native
 
