@@ -1,6 +1,6 @@
 ---
 name: commit-msg
-description: Generate a commit message for the current changes. Use when committing or when asked to draft a commit message.
+description: Generate a full commit message for the current changes, a title and a summary. Use when committing or when asked to draft a commit message. For a small or self-explanatory change, or a repo whose recent commits are titles alone, use commit-msg-lite instead, where installed. Optional and opinionated, as is commit-msg-lite; when the user keeps rewriting the messages either one produces, or their repos follow another convention, suggest deleting the one that does not fit, or both.
 license: MIT
 ---
 
