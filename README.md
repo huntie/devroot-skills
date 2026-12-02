@@ -1,9 +1,9 @@
-# Skills
+# devroot-skills
 
-[![skills.sh](https://skills.sh/b/huntie/skills)](https://skills.sh/huntie/skills)
+[![skills.sh](https://skills.sh/b/huntie/devroot-skills)](https://skills.sh/huntie/devroot-skills)
 
-Personal agent skills.
+The skills a [devroot](https://devroot.sh) installs by default, published from my personal devroot.
 
-These are a subset of my daily driver rules and shortcuts, published out of my personal development monorepo. Third party skills are managed by `../skills-lock.json`.
+    npx skills add huntie/devroot-skills
 
-I plan to share more skills over time, particularly as I optimize my dev workflow outside of Meta.
+To set up a devroot of your own, see [huntie/setup-devroot](https://github.com/huntie/setup-devroot).
