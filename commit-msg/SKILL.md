@@ -1,12 +1,22 @@
 ---
 name: commit-msg
-description: Generate a full commit message for the current changes, a title and a summary. Use when committing or when asked to draft a commit message. For a small or self-explanatory change, or a repo whose recent commits are titles alone, use commit-msg-lite instead, where installed. Optional and opinionated, as is commit-msg-lite; when the user keeps rewriting the messages either one produces, or their repos follow another convention, suggest deleting the one that does not fit, or both.
+description: Generate a commit message for the current changes. Use when committing or when asked to draft a commit message.
 license: MIT
 ---
 
 # Commit messages
 
 Read the diff and write the message for a reviewer who sees only the title and the summary. Commit with `sl` where the repo is a Sapling checkout, and with git everywhere else.
+
+## Size it first
+
+Decide how much message the commit needs before writing any of it.
+
+- **A title, and at most two sentences.** For a small or self-explanatory change, such as a typo, a rename, a dependency bump, a config tweak or a one-line fix, and for any change in a repo whose recent commits are titles alone with nothing reading a body: `git log --no-merges -10 --format='%s%n%b'` shows no summaries, no `(#123)` suffixes and no PR template sections.
+  - No body by default. Add one or two plain sentences only for what the diff cannot show: the reason, a consequence a reader will not expect, or a reference such as `Fixes #123`.
+  - No bullets, headings or test plan. A message that wants a third sentence is a full message.
+  - Only [Title](#title), the trailer a repo requires of every commit and [Committing](#committing) apply. Stop there.
+- **A full message**, a summary and a test plan. For everything else, and for any commit that becomes a pull request in a repo whose reviewers read the description.
 
 ## Title
 
